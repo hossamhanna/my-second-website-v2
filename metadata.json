@@ -1,0 +1,6 @@
+{
+  "name": "الحلواني للزيوت العطرية | Al Halawani Essential Oils",
+  "description": "متجر الحلواني للزيوت العطرية والعطور المركزة والمسك والعود والبخور الفاخر في عمّان، الأردن.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
